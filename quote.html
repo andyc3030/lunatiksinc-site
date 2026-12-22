@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote | Lunatiks CFO</title>
+<meta name="description" content="Answer a few questions about your paperwork and we will come back with a written quotation and a named person to run it.">
+<link rel="canonical" href="https://lunatiksinc.com/prices.html">
+<meta property="og:title" content="Get a quote | Lunatiks CFO">
+<meta property="og:description" content="Answer a few questions about your paperwork and we will come back with a written quotation and a named person to run it.">
+<meta property="og:url" content="https://lunatiksinc.com/prices.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E0F14">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html" aria-label="Lunatiks Inc. home"><img src="assets/logo-web.png" alt="Lunatiks Inc." width="4712" height="2519"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">The service</a>
+      <a href="quote.html" aria-current="page">Get a quote</a>
+      <a href="coming-soon.html">Coming soon</a>
+      <a href="security.html">Security</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary btn-sm" href="contact.html" data-event="cta_nav">Talk to us</a>    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Get a quote</p>
+    <h1>Tell us what you have and we will price it.</h1>
+    <p class="lede">We do not publish a tariff, because the right answer depends on how much paperwork actually comes through your door. Answer these and we will come back with a written quotation and the name of the person who would run your books. If it is not worth it for you, we will say so.</p>
+  </div>
+</section>
+
+<section aria-labelledby="form">
+  <div class="wrap">
+    <h2 id="form" class="vh">Questionnaire</h2>
+    <form id="q" novalidate>
+      <fieldset>
+        <legend>Where you are</legend>
+        <div class="fgrid">
+          <label for="f-juris">Where the business is registered
+            <select id="f-juris" name="jurisdiction" required>
+              <option value="">Choose</option>
+              <option>Barbados</option>
+              <option>United Kingdom</option>
+              <option>Both</option>
+              <option>Somewhere else</option>
+            </select></label>
+        </div>
+        <p class="muted small" id="elsewhereNote" hidden>We work in Barbados and the United Kingdom. Tell us where you are in the notes and we will say honestly whether we can help.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Who you are</legend>
+        <div class="fgrid">
+          <label for="f-name">Your name<input id="f-name" name="name" required autocomplete="name"></label>
+          <label for="f-biz">Business name<input id="f-biz" name="business" required autocomplete="organization"></label>
+          <label for="f-email">Work email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+          <label for="f-phone">Phone, if you prefer a call<input id="f-phone" name="phone" autocomplete="tel"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>The size of the job</legend>
+        <div class="fgrid">
+          <label for="f-sites">Locations<select id="f-sites" name="sites"><option value="">Choose</option><option>One</option><option>Two</option><option>Three or more</option></select></label>
+          <label for="f-docs">Supplier invoices and receipts a month<select id="f-docs" name="docs"><option value="">Choose</option><option>Under 50</option><option>50 to 125</option><option>125 to 300</option><option>Over 300</option></select></label>
+          <label for="f-lines">Bank and card lines a month<select id="f-lines" name="lines"><option value="">Choose</option><option>Under 150</option><option>150 to 400</option><option>400 to 900</option><option>Over 900</option></select></label>
+          <label for="f-staff">People on the payroll<select id="f-staff" name="staff"><option value="">Choose</option><option>None</option><option>1 to 5</option><option>6 to 20</option><option>Over 20</option></select></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>What you need from us</legend>
+        <div class="checks">
+          <label class="chk"><input type="checkbox" name="need" value="Books kept current each week"> Books kept current each week</label>
+          <label class="chk"><input type="checkbox" name="need" value="VAT return prepared each period"> VAT return prepared each period</label>
+          <label class="chk"><input type="checkbox" name="need" value="Corporation tax return prepared"> Corporation tax return prepared</label>
+          <label class="chk"><input type="checkbox" name="need" value="Month-end pack for my accountant"> A month-end pack for my accountant</label>
+        </div>
+        <div class="fgrid">
+          <label for="f-rec">How you keep records today<select id="f-rec" name="records"><option value="">Choose</option><option>Paper and a shoebox</option><option>Spreadsheets</option><option>An online set of books</option><option>A mix</option></select></label>
+          <label for="f-ye">Financial year end<input id="f-ye" name="yearend" placeholder="e.g. 31 December"></label>
+          <label for="f-acct">Do you already have an accountant<select id="f-acct" name="acct"><option value="">Choose</option><option>Yes</option><option>No</option></select></label>
+        </div>
+      </fieldset>
+
+      <fieldset id="bbBlock" hidden>
+        <legend>Barbados</legend>
+        <div class="fgrid">
+          <label for="f-vat">Registered for VAT<select id="f-vat" name="vat"><option value="">Choose</option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+          <label for="f-bo">Beneficial ownership filings<select id="f-bo" name="bo"><option value="">Choose</option><option>Need the first filing</option><option>Need the yearly confirmation</option><option>An owner has changed</option><option>Already handled</option><option>Not sure</option></select></label>
+          <label for="f-rev">Annual gross revenue<select id="f-rev" name="revenue"><option value="">Choose</option><option>Under BBD 1 million</option><option>BBD 1 million or more</option><option>Rather not say</option></select></label>
+          <label for="f-ext">Is it an external company<select id="f-ext" name="external"><option value="">Choose</option><option>No</option><option>Yes</option><option>Not sure</option></select></label>
+        </div>
+        <p class="muted small">We ask about revenue and external status because above BBD 1 million, and for every external company, beneficial ownership must be filed through a licensed corporate and trust service provider, which we are not. We would prepare the pack and your provider would file it.</p>
+      </fieldset>
+
+      <fieldset id="ukBlock" hidden>
+        <legend>United Kingdom</legend>
+        <div class="fgrid">
+          <label for="f-ch">Companies House number<input id="f-ch" name="companies_house" placeholder="e.g. 12345678"></label>
+          <label for="f-ukvat">VAT scheme<select id="f-ukvat" name="uk_vat"><option value="">Choose</option><option>Not registered</option><option>Standard</option><option>Flat rate</option><option>Not sure</option></select></label>
+          <label for="f-stag">VAT quarter stagger<select id="f-stag" name="stagger"><option value="">Choose</option><option>Not registered</option><option>Stagger 1</option><option>Stagger 2</option><option>Stagger 3</option><option>Monthly</option><option>Not sure</option></select></label>
+          <label for="f-dir">Directors<select id="f-dir" name="directors"><option value="">Choose</option><option>One</option><option>Two</option><option>More than two</option></select></label>
+          <label for="f-sa">Personal tax returns needed<select id="f-sa" name="self_assessment"><option value="">Choose</option><option>None</option><option>One</option><option>Two</option><option>More than two</option></select></label>
+          <label for="f-ir">Contracts with status determination statements<select id="f-ir" name="sds"><option value="">Choose</option><option>Yes, I hold them</option><option>No</option><option>Not sure</option></select></label>
+        </div>
+        <p class="muted small">We collect and keep your own status determination statements as records. We do not give an opinion on your status or review your contracts for it.</p>
+        <p class="muted small">We take United Kingdom work alongside Barbados. Scope and terms for it are being updated, so we will confirm both in writing before anything is agreed.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>The question that decides it</legend>
+        <label class="wide" for="f-hours">Hours a month you or your staff currently spend on this paperwork
+          <select id="f-hours" name="hours"><option value="">Choose</option><option>Under 5</option><option>5 to 10</option><option>10 to 15</option><option>15 to 25</option><option>25 to 40</option><option>Over 40</option></select></label>
+        <p class="muted small">We ask because the fee has to be worth less than the time it saves you. If it is not, we would rather tell you now than invoice you for a year.</p>
+        <label class="wide" for="f-notes">Anything else we should know<textarea id="f-notes" name="notes" rows="3"></textarea></label>
+      </fieldset>
+
+      <label class="chk consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" required> I agree that Lunatiks Inc. may hold these details to answer my enquiry, as set out in the <a href="website-privacy.html">privacy notice</a>.</label>
+
+      <div class="actions"><button class="btn btn-primary" type="submit">Send this to us</button></div>
+      <p class="muted small">This opens your own email with the answers already written in. You press send, so nothing leaves your device until you do. If your email does not open, the same text appears below to copy.</p>
+    </form>
+
+    <div id="summary" class="notice" hidden>
+      <h3>Your summary</h3>
+      <pre id="summaryText"></pre>
+      <div class="actions"><a class="btn btn-primary" id="mailLink" href="#" hidden>Open this in your email</a><button class="btn btn-ghost" type="button" id="copyBtn">Copy this instead</button></div>
+      <p class="small">If your email did not open, send this to <strong>admin@lunatiksinc.com</strong> and we will come back with a written quotation.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var f=document.getElementById('q'), out=document.getElementById('summary'), txt=document.getElementById('summaryText');
+  if(!f) return;
+  var L={jurisdiction:'Registered in',name:'Name',business:'Business',email:'Email',phone:'Phone',
+    sites:'Locations',docs:'Supplier documents a month',lines:'Bank and card lines a month',staff:'People on payroll',
+    records:'Records kept',yearend:'Year end',acct:'Has an accountant',
+    vat:'Registered for VAT',bo:'Beneficial ownership',revenue:'Annual gross revenue',external:'External company',
+    companies_house:'Companies House number',uk_vat:'UK VAT scheme',stagger:'VAT stagger',directors:'Directors',
+    self_assessment:'Personal tax returns',sds:'Holds status determination statements',
+    hours:'Hours a month spent today',notes:'Notes'};
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.reportValidity()) return;
+    var d=new FormData(f), rows=[], needs=d.getAll('need');
+    Object.keys(L).forEach(function(k){
+      var el=f.elements[k];
+      if(el && el.closest('fieldset') && el.closest('fieldset').hidden) return;
+      var v=(d.get(k)||'').toString().trim();
+      if(v) rows.push(L[k]+': '+v);
+    });
+    if(needs.length) rows.push('Wants: '+needs.join('; '));
+    var body='Lunatiks CFO enquiry\n\n'+rows.join('\n');
+    txt.textContent=body;
+    out.hidden=false;
+    out.scrollIntoView({behavior:'smooth',block:'start'});
+    // Write the email for them. They press send.
+    var subj='Lunatiks CFO enquiry: '+((d.get('business')||'').toString().trim()||'new enquiry');
+    var href='mailto:admin@lunatiksinc.com?subject='+encodeURIComponent(subj)
+      +'&body='+encodeURIComponent(body);
+    var link=document.getElementById('mailLink');
+    if(link){ link.href=href; link.hidden=false; }
+    try { window.location.href=href; } catch(err) {}
+  });
+  var c=document.getElementById('copyBtn');
+  if(c) c.addEventListener('click',function(){
+    function sel(){var r=document.createRange();r.selectNodeContents(txt);
+      var s=window.getSelection();s.removeAllRanges();s.addRange(r);c.textContent='Select and copy';}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt.textContent).then(function(){
+        c.textContent='Copied'; setTimeout(function(){c.textContent='Copy this';},1600);},sel);
+    } else sel();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var j=document.getElementById('f-juris'), bb=document.getElementById('bbBlock'),
+      uk=document.getElementById('ukBlock'), el=document.getElementById('elsewhereNote');
+  if(!j) return;
+  function sync(){
+    var v=j.value;
+    bb.hidden = !(v==='Barbados'||v==='Both');
+    uk.hidden = !(v==='United Kingdom'||v==='Both');
+    el.hidden = v!=='Somewhere else';
+  }
+  j.addEventListener('change',sync); sync();
+})();
+</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="contact.html">Contact</a>
+      <a href="website-privacy.html">Privacy notice</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="security.html">Security</a>
+      <a href="coming-soon.html">Coming soon</a>
+      <a href="games/index.html" data-event="footer_games">Lunatiks Games</a>
+    </nav>
+    <!-- TODO(entity): replace with the registered name and number once incorporation is evidenced. -->
+    <p>Lunatiks Inc. (incorporation in progress, Barbados).</p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

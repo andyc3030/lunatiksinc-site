@@ -1,0 +1,159 @@
+/* Lunatiks corporate site.
+   Palette: docs/brand/design-tokens.md v1.1, owner-approved 2026-11-09 (decision D3).
+   That decision sets obsidian with silver for the website and states "no jester or
+   neon (game division only)". The earlier values here were the Lunatiks Games neon
+   palette, which docs/brand/sets/README.md keeps out of the corporate sets; they are
+   replaced below. The neon palette remains correct on /games and is unchanged there.
+   Logo: v7 "Lunatiks Inc." head wordmark with Lunatiks CDD and Lunatiks CFO
+   sub-divisions, silver variants from docs/brand/sets (pending trademark search).
+   Contrast on obsidian: fill/white 9.14:1, rule 5.78:1, border 3.08:1, body 15.89:1. */
+:root {
+  /* Brand kit of 2026-12-21, owner approved. It supersedes the obsidian and silver
+     palette of decision D3 (2026-11-09). Contrast measured against WCAG 2.2 AA:
+     ink 16.39:1 on graphite, blue 6.34:1, amethyst 4.64:1 on the graphite edge.
+     White on an amethyst fill is only 4.10:1 and on a blue fill 3.00:1, so text on
+     either fill is graphite, never white. */
+  --lunatiks-primary: #9966CC;   /* Amethyst. Fills; graphite on it is 4.64:1 */
+  --rule: #9966CC;               /* Rules, corner marks, icons */
+  --blue: #3C96FF;               /* The other end of every sweep, 6.34:1 as text */
+  --lunatiks-text: #ECEEF4;      /* Ink, body text on graphite, 16.39:1 */
+  --lunatiks-background: #110F17;/* Graphite, at the edges */
+  --graphite-centre: #181124;    /* Graphite at the middle of the page */
+  --lunatiks-title-font: "Liberation Sans", Arial, Helvetica, sans-serif;
+  --lunatiks-body-font: "Liberation Sans", Arial, Helvetica, sans-serif;
+
+  /* Derived */
+  --surface: #181124;
+  --surface-2: #221A33;
+  --border: #38334A;
+  --muted: #9AA0AE;              /* 7.4:1 on graphite */
+  --silver: #ECE3F5;             /* Pale amethyst */
+  --link: #3C96FF;               /* Blue reads better as a link than amethyst */
+  --focus: #9966CC;
+  --warn-bg: #3b2f00;
+  --warn-text: #ffe9a8;
+  --radius: 3px;
+  --max: 1080px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--lunatiks-background);
+  background-image: radial-gradient(120% 80% at 50% 38%, var(--graphite-centre) 0%, var(--lunatiks-background) 72%);
+  background-attachment: fixed;
+  color: var(--lunatiks-text);
+  font: 400 1.0625rem/1.65 var(--lunatiks-body-font);
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--lunatiks-body-font); font-weight: 600; line-height: 1.2; margin: 0 0 .6em; }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); letter-spacing: -.01em; }
+h2 { font-size: clamp(1.45rem, 3.4vw, 2rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+.wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+.skip { position: absolute; left: -999px; top: 0; background: #fff; color: #000; padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--border); background: rgba(11, 11, 20, .96); position: sticky; top: 0; z-index: 5; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.wordmark { font-family: var(--lunatiks-title-font); font-weight: 700; color: var(--silver); text-decoration: none; letter-spacing: .08em; font-size: 1.05rem; }
+.wordmark { display: inline-flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; }
+.wordmark img { height: 26px; width: auto; display: block; }
+.wordmark span { color: var(--muted); font-weight: 400; font-family: var(--lunatiks-body-font); letter-spacing: .02em; margin-left: 0; font-size: .9rem; }
+.nav { display: flex; gap: 4px 18px; flex-wrap: wrap; align-items: center; font-size: .95rem; }
+.nav a { color: var(--muted); text-decoration: none; padding: 6px 0; }
+.nav a:hover, .nav a[aria-current="page"] { color: #fff; }
+.nav a[aria-current="page"] { border-bottom: 2px solid var(--rule); }
+
+/* Buttons */
+.btn { display: inline-block; font: 600 1rem/1.2 var(--lunatiks-body-font); padding: 14px 22px; border-radius: var(--radius); text-decoration: none; border: 2px solid transparent; cursor: pointer; text-align: center; }
+.btn-primary { background: var(--lunatiks-primary); color: #110F17; }
+.btn-primary:hover { background: #6a00dd; color: #fff; }
+.btn-ghost { border-color: var(--border); color: var(--lunatiks-text); background: transparent; }
+.btn-ghost:hover { border-color: var(--link); color: #fff; }
+.btn-sm { padding: 9px 14px; font-size: .92rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; }
+
+/* Sections */
+section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+.hero { padding: 64px 0 48px; }
+.eyebrow { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 600; margin-bottom: 14px; }
+.lede { font-size: 1.18rem; color: var(--silver); max-width: 760px; }
+.strip { margin-top: 28px; padding: 14px 16px; border-left: 4px solid var(--rule); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; max-width: 760px; }
+.muted { color: var(--muted); }
+.small { font-size: .9rem; }
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+.card h3 { margin-bottom: .4em; }
+.status { display: inline-block; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--silver); margin-bottom: 10px; }
+.status.live { border-color: var(--rule); color: #fff; background: rgba(91, 44, 158, .30); }
+.price { font-weight: 600; color: #fff; }
+ol.steps { padding-left: 1.3em; display: grid; gap: 10px; max-width: 780px; }
+ol.steps li::marker { color: var(--link); font-weight: 700; }
+ul.ticks { padding-left: 1.2em; }
+ul.ticks li { margin-bottom: 6px; }
+.quote-block { font-size: 1.1rem; color: var(--silver); max-width: 760px; border-left: 3px solid var(--border); padding-left: 16px; }
+.banner { background: var(--warn-bg); color: var(--warn-text); text-align: center; font-size: .9rem; font-weight: 600; padding: 8px 16px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--silver); font-weight: 600; }
+.flag { color: var(--warn-text); font-weight: 600; }
+.ok { color: #9ff0c4; font-weight: 600; }
+
+/* Forms and calculator */
+form, .calc { display: grid; gap: 14px; max-width: 560px; }
+label { font-weight: 600; display: grid; gap: 6px; }
+input, select, textarea { font: 400 1rem var(--lunatiks-body-font); padding: 11px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: #fff; width: 100%; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+.check input { width: auto; margin-top: 5px; }
+.result { font-size: 1.15rem; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.result strong { font-size: 1.5rem; color: #fff; }
+.notice { padding: 12px 14px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); }
+
+/* Footer */
+.site-footer { padding: 36px 0 48px; color: var(--muted); font-size: .92rem; }
+.site-footer .wrap { display: grid; gap: 14px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.site-footer a { color: var(--muted); }
+.site-footer a:hover { color: #fff; }
+
+@media (min-width: 760px) {
+  .hero { padding: 96px 0 72px; }
+  section { padding: 72px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* Nav button keeps white text (overrides .nav a colour; contrast 6.39:1) */
+.nav a.btn-primary, .nav a.btn-primary:hover { color: #fff; padding: 9px 14px; border-bottom: 0; }
+
+/* Sub-division logos (Lunatiks CDD, Lunatiks CFO) */
+.lockup { display: block; height: auto; max-width: 100%; margin: 0 0 14px; }
+
+/* Logo: the business card front with its printed keyline cropped off. */
+.wordmark img { display: block; width: clamp(124px, 15vw, 184px); height: auto; border-radius: 2px; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+/* Questionnaire */
+form fieldset { border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; margin: 0 0 18px; min-width: 0; }
+form legend { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--rule); padding: 0 8px; font-weight: 700; }
+.fgrid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+form label { display: block; font-size: .88rem; color: var(--muted); min-width: 0; }
+form label.wide { max-width: 520px; }
+form input, form select, form textarea { display: block; width: 100%; margin-top: 6px; font: 400 1rem var(--lunatiks-body-font);
+  padding: 11px 12px; border-radius: var(--radius); border: 1px solid var(--border); background: #0C0A12; color: var(--lunatiks-text); }
+form input:focus, form select:focus, form textarea:focus { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--rule); }
+.checks { display: grid; gap: 10px; margin-bottom: 18px; }
+label.chk { display: flex; align-items: flex-start; gap: 10px; color: var(--lunatiks-text); font-size: .97rem; }
+label.chk input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--rule); }
+label.consent { margin: 4px 0 0; color: var(--muted); font-size: .9rem; max-width: 62ch; }
+#summary pre { white-space: pre-wrap; word-break: break-word; font: 400 .92rem/1.6 ui-monospace, Menlo, monospace;
+  color: var(--lunatiks-text); background: #0C0A12; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; overflow-x: auto; }

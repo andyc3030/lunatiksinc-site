@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Patterns | Lunatiks Games</title>
+<meta name="description" content="A pattern puzzle about filling rows with matching tiles. In closed testing on Google Play. Join the test.">
+<!-- TODO(domain): separate games site under S3; replace DOMAIN-GAMES once chosen (lunatiks-inc domain study). -->
+<link rel="canonical" href="https://lunatiksinc.com/games/">
+<meta property="og:title" content="Pocket Patterns | Lunatiks Games">
+<meta property="og:description" content="A pattern puzzle about filling rows with matching tiles. Join the closed test.">
+<meta property="og:image" content="https://lunatiksinc.com/games/assets/jester-192.png">
+<meta name="theme-color" content="#0b0b14">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+<style>
+  /* Games register: full neon palette from lunatiks-inc brand/brand.css. Jester allowed here only. */
+  :root {
+    --lunatiks-primary: #7b00ff; --lunatiks-accent: #ff00cc; --lunatiks-highlight: #00e5ff;
+    --lunatiks-detail: #ffc300; --lunatiks-text: #ffffff; --lunatiks-background: #0b0b14;
+    --lunatiks-title-font: "Orbitron", sans-serif; --lunatiks-body-font: "Exo 2", sans-serif;
+    --surface: #15122a; --border: #3a2a66; --muted: #c4bce0;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--lunatiks-background); color: var(--lunatiks-text); font: 400 1.0625rem/1.65 var(--lunatiks-body-font); }
+  a { color: var(--lunatiks-highlight); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--lunatiks-detail); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .skip { position: absolute; left: -999px; top: 0; background: #fff; color: #000; padding: 8px 12px; }
+  .skip:focus { left: 8px; }
+  header { padding: 18px 0; border-bottom: 1px solid var(--border); }
+  header .wrap { display: flex; align-items: center; gap: 12px; }
+  header img { width: 120px; height: auto; }
+  .hero { padding: 48px 16px 40px; display: grid; gap: 28px; align-items: center; }
+  .hero img.jester { width: 160px; height: 160px; border-radius: 28px; box-shadow: 0 0 36px rgba(255, 0, 204, .45), 0 0 72px rgba(123, 0, 255, .35); }
+  h1 { font-family: var(--lunatiks-title-font); font-weight: 700; font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.1; margin: 0 0 12px;
+       background: linear-gradient(90deg, #fff, #ff7ae6 55%, #7fefff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tone { font-family: var(--lunatiks-title-font); color: var(--lunatiks-detail); letter-spacing: .06em; font-size: 1rem; margin: 0 0 16px; }
+  .lede { font-size: 1.2rem; max-width: 640px; margin: 0 0 14px; }
+  .status { display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--lunatiks-accent); color: #fff; font-weight: 600; font-size: .9rem; }
+  section { padding: 44px 0; border-top: 1px solid var(--border); }
+  h2 { font-weight: 600; font-size: 1.6rem; margin: 0 0 12px; }
+  .btn { display: inline-block; font: 600 1.05rem/1.2 var(--lunatiks-body-font); padding: 14px 24px; border-radius: 12px; border: 0; cursor: pointer; text-decoration: none;
+         background: linear-gradient(90deg, var(--lunatiks-primary), #b0008f); color: #fff; box-shadow: 0 0 22px rgba(255, 0, 204, .35); }
+  .btn:hover { filter: brightness(1.1); }
+  form { display: grid; gap: 14px; max-width: 520px; }
+  label { font-weight: 600; display: grid; gap: 6px; }
+  input { font: 400 1rem var(--lunatiks-body-font); padding: 11px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: #fff; width: 100%; }
+  .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+  .check input { width: auto; margin-top: 5px; }
+  .note { color: var(--muted); font-size: .95rem; }
+  .notice { padding: 12px 14px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); }
+  ul { padding-left: 1.2em; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: .92rem; border-top: 1px solid var(--border); }
+  footer a { color: var(--muted); }
+  @media (min-width: 720px) { .hero { grid-template-columns: 180px 1fr; padding: 72px 16px 56px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap"><img src="assets/games-lockup.png" alt="Lunatiks Games" width="160" height="85"></div>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <img class="jester" src="assets/jester-192.png" alt="Lunatiks neon jester" width="192" height="192">
+    <div>
+      <h1>Pocket Patterns</h1>
+      <p class="tone">Small board. Big plans.</p>
+      <p class="lede">A pattern puzzle about filling rows with matching tiles. Place a patch, rotate it, and clear a whole row of one tile. A mixed row stays put, so plan ahead. No timer.</p>
+      <p><span class="status">In closed testing on Google Play</span></p>
+      <p><a class="btn" href="#join" data-event="cta_join_test">Join the test</a></p>
+    </div>
+  </div>
+
+  <section aria-labelledby="what">
+    <div class="wrap">
+      <h2 id="what">What you are signing up for</h2>
+      <ul>
+        <li>Android only for now.</li>
+        <li>No ratings yet, because it is not public yet.</li>
+        <li>Made by the Lunatiks crew. Tell us what made you stop playing; that is the feedback we need most.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="join">
+    <div class="wrap">
+      <h2 id="join">Join the test</h2>
+      <p class="note">You need a Google account. We add your Google account email to the tester list and send you a Google Play opt-in link; you join by opting in and installing. Testers must be 13 or older.</p>
+      <!-- TODO(lead form): not connected. Founder to approve how tester emails are collected and stored. -->
+      <form data-unconnected data-event-submit="form_submit_tester" novalidate>
+        <label for="gmail">Google account email<input id="gmail" name="email" type="email" autocomplete="email" required></label>
+        <label class="check" for="age"><input id="age" name="age13" type="checkbox" required> <span>I am 13 or older.</span></label>
+        <label class="check" for="consent"><input id="consent" name="consent" type="checkbox" required> <span>Add this email to the Pocket Patterns tester list and send me the opt-in link, as described in the <a href="../privacy.html">privacy notice</a>.</span></label>
+        <button class="btn" type="submit">Join the test</button>
+        <p class="notice form-status" role="status" tabindex="-1" hidden>This form is not connected yet, so nothing was sent. Please email <a href="mailto:admin@lunatiksinc.com">admin@lunatiksinc.com</a> with the Google account you want to test with.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><a href="../privacy.html">Privacy notice</a> · <a href="../index.html" data-event="footer_corporate">Lunatiks Inc. business software</a></p>
+    <!-- TODO(entity): replace with the registered name and number once CAIPO approval is evidenced. -->
+    <p>Lunatiks Inc. (incorporation in progress, Barbados). Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
