@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Patterns | Lunatiks Games</title>
-<meta name="description" content="A pattern puzzle about filling rows with matching tiles. In closed testing on Google Play. Join the test.">
+<title>Pocket Patterns | Free Android download | Lunatiks Games</title>
+<meta name="description" content="A pattern puzzle about filling rows with matching tiles. Free Android preview, no ads, no timer.">
 <!-- TODO(domain): separate games site under S3; replace DOMAIN-GAMES once chosen (lunatiks-inc domain study). -->
 <link rel="canonical" href="https://lunatiksinc.com/games/">
 <meta property="og:title" content="Pocket Patterns | Lunatiks Games">
-<meta property="og:description" content="A pattern puzzle about filling rows with matching tiles. Join the closed test.">
+<meta property="og:description" content="A pattern puzzle about filling rows with matching tiles. Free Android preview, no ads, no timer.">
 <meta property="og:image" content="https://lunatiksinc.com/games/assets/jester-192.png">
 <meta name="theme-color" content="#0b0b14">
 <link rel="icon" href="assets/favicon.ico">
@@ -56,6 +56,13 @@
   footer { padding: 32px 0 48px; color: var(--muted); font-size: .92rem; border-top: 1px solid var(--border); }
   footer a { color: var(--muted); }
   @media (min-width: 720px) { .hero { grid-template-columns: 180px 1fr; padding: 72px 16px 56px; } }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 14px; margin: 18px 0; max-width: 760px; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; display: block;
+    border: 1px solid rgba(255,255,255,.14); }
+  .btn.ghost { background: transparent; border: 1px solid currentColor; }
+  .dl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .dl .meta { font-size: .85rem; opacity: .75; }
 </style>
 </head>
 <body>
@@ -69,45 +76,104 @@
     <div>
       <h1>Pocket Patterns</h1>
       <p class="tone">Small board. Big plans.</p>
-      <p class="lede">A pattern puzzle about filling rows with matching tiles. Place a patch, rotate it and clear a whole row of one tile. A mixed row stays put, so plan ahead. No timer.</p>
-      <p><span class="status">In closed testing on Google Play</span></p>
-      <p><a class="btn" href="#join" data-event="cta_join_test">Join the test</a></p>
+      <p class="lede">Place a patch. Rotate it. Clear a whole row of one tile. A mixed row stays put, so think two moves ahead.</p>
+      <p><span class="status">Free preview build. Android. No ads.</span></p>
+      <p class="dl">
+        <a class="btn" href="assets/pocket-patterns-preview.apk" download data-event="cta_download_apk">Download free</a>
+        <a class="btn ghost" href="#updates" data-event="cta_updates">Tell me when it lands</a>
+        <span class="meta">9.8 MB &middot; Android &middot; 13 or older</span>
+      </p>
     </div>
   </div>
 
+  <section aria-labelledby="look">
+    <div class="wrap">
+      <h2 id="look">A look at it</h2>
+      <div class="shots">
+        <img src="assets/pp-1.jpg" alt="Pocket Patterns board with patches placed in a row" width="480" height="853" loading="lazy">
+        <img src="assets/pp-2.jpg" alt="Playing against the Guildmaster Weaver, who blocks your lines" width="480" height="853" loading="lazy">
+        <img src="assets/pp-3.jpg" alt="Pocket Patterns board part way through a game" width="480" height="853" loading="lazy">
+      </div>
+    </div>
+  </section>
+
   <section aria-labelledby="what">
     <div class="wrap">
-      <h2 id="what">What you are signing up for</h2>
+      <h2 id="what">What you get</h2>
       <ul>
-        <li>Android only for now.</li>
-        <li>No ratings yet, because it is not public yet.</li>
-        <li>Made by the Lunatiks crew. Tell us what made you stop playing; that is the feedback we need most.</li>
+        <li>An 8 by 8 board. Fill a row or column with one tile and it clears.</li>
+        <li>A mixed row stays put. That is the whole game.</li>
+        <li>Play the Guildmaster Weaver, who takes turns on your board and blocks your lines.</li>
+        <li>Pass and play for 2 to 4 on one phone, one shared board.</li>
+        <li>No timer, no clock, no pressure.</li>
+        <li>Play coins you earn by playing. They cannot be bought and cannot be cashed out.</li>
+        <li>No ads in this build.</li>
       </ul>
     </div>
   </section>
 
-  <section aria-labelledby="join">
+  <section aria-labelledby="install">
     <div class="wrap">
-      <h2 id="join">Join the test</h2>
-      <p class="note">You need a Google account. We add your Google account email to the tester list and send you a Google Play opt-in link; you join by opting in and installing. Testers must be 13 or older.</p>
-      <!-- TODO(lead form): not connected. Founder to approve how tester emails are collected and stored. -->
-      <form data-unconnected data-event-submit="form_submit_tester" novalidate>
-        <label for="gmail">Google account email<input id="gmail" name="email" type="email" autocomplete="email" required></label>
-        <label class="check" for="age"><input id="age" name="age13" type="checkbox" required> <span>I am 13 or older.</span></label>
-        <label class="check" for="consent"><input id="consent" name="consent" type="checkbox" required> <span>Add this email to the Pocket Patterns tester list and send me the opt-in link, as described in the <a href="../privacy.html">privacy notice</a>.</span></label>
-        <button class="btn" type="submit">Join the test</button>
-        <p class="notice form-status" role="status" tabindex="-1" hidden>This form is not connected yet, so nothing was sent. Please email <a href="mailto:admin@lunatiksinc.com">admin@lunatiksinc.com</a> with the Google account you want to test with.</p>
+      <h2 id="install">Installing it</h2>
+      <ol>
+        <li>Tap <strong>Download free</strong>. Android will ask whether to allow installs from your browser. Say yes.</li>
+        <li>Open the downloaded file and install.</li>
+        <li>It installs as <code>com.pocketpatterns.lunatiks.preview</code>, beside the Play test version, so you can keep both.</li>
+      </ol>
+      <p class="note">This is a preview build, not the Google Play release. Android only. Made by the Lunatiks crew. Tell us what made you stop playing; that is the feedback we need most.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="updates">
+    <div class="wrap">
+      <h2 id="updates">Tell me when it lands</h2>
+      <p class="note">Leave an email and we will tell you when Pocket Patterns reaches Google Play. Nothing else, and never passed on. If you would rather join the closed test now, say so in the message and send us the Google account you want to test with.</p>
+      <form id="ppform" novalidate>
+        <label for="ppmail">Email<input id="ppmail" name="email" type="email" autocomplete="email" required></label>
+        <label class="check" for="ppage"><input id="ppage" name="age13" type="checkbox" required> <span>I am 13 or older.</span></label>
+        <label class="check" for="ppconsent"><input id="ppconsent" name="consent" type="checkbox" required> <span>Keep my email to tell me when Pocket Patterns is released, as set out in the <a href="../website-privacy.html">privacy notice</a>.</span></label>
+        <button class="btn" type="submit">Tell me when it lands</button>
+        <p class="notice form-status" role="status" tabindex="-1" hidden></p>
       </form>
     </div>
   </section>
 </main>
 <footer>
   <div class="wrap">
-    <p><a href="../privacy.html">Privacy notice</a> · <a href="../index.html" data-event="footer_corporate">Lunatiks Inc. business software</a></p>
+    <p><a href="../website-privacy.html">Privacy notice</a> · <a href="../index.html" data-event="footer_corporate">Lunatiks Inc. business software</a></p>
     <!-- TODO(entity): replace with the registered name and number once CAIPO approval is evidenced. -->
     <p>Lunatiks Inc. (incorporation in progress, Barbados). Google Play is a trademark of Google LLC.</p>
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script>
+(function () {
+  var f = document.getElementById("ppform");
+  if (!f) { return; }
+  var status = f.querySelector(".form-status");
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = f.email.value.trim();
+    if (!email || !f.age13.checked || !f.consent.checked) {
+      status.hidden = false;
+      status.textContent = "Please add your email and tick both boxes.";
+      status.focus();
+      return;
+    }
+    var body = "Please tell me when Pocket Patterns is released.\n\n"
+      + "Email: " + email + "\n"
+      + "I am 13 or older: yes\n"
+      + "I agree to be contacted about the release: yes\n";
+    status.hidden = false;
+    status.innerHTML = "Your email app should have opened with this ready to send. "
+      + "Nothing has been sent until you press send there. If it did not open, "
+      + "email <strong>admin@lunatiksinc.com</strong> with the address you want us to use.";
+    status.focus();
+    window.location.href = "mailto:admin@lunatiksinc.com"
+      + "?subject=" + encodeURIComponent("Pocket Patterns: tell me when it lands")
+      + "&body=" + encodeURIComponent(body);
+  });
+}());
+</script>
 </body>
 </html>
