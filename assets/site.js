@@ -1,12 +1,14 @@
-/* Lunatiks corporate site behaviour. No cookies, no storage, no network calls.
+/* Lunatiks corporate site behaviour.
    Measurement: elements carry data-event names from docs/sales/website-event-plan.md.
-   TODO(measurement): track() is a no-op until a first-party, cookieless endpoint is approved
-   by the founder (PECR Sch. A1 para 5: notice plus a simple way to object). */
+   track() hands them to assets/analytics.js, which is first-party and cookieless and
+   does nothing at all until its ENDPOINT is set. See that file for why this is not
+   Google Analytics (PECR Sch. A1 para 5, in force 5 February 2026). */
 (function () {
   "use strict";
 
-  function track(_name) {
-    /* intentionally empty: no analytics vendor or endpoint approved */
+  function track(name) {
+    var m = window.LunatiksMeasure;
+    if (m && typeof m.send === "function") { m.send(name); }
   }
 
   document.addEventListener("click", function (e) {
