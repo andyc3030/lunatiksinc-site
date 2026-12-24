@@ -78,10 +78,15 @@
       v: viewportBucket()
     };
     try {
-      var body = new Blob([JSON.stringify(payload)], { type: "application/json" });
+      // text/plain, not application/json, on purpose. application/json is not a
+      // CORS-safelisted content type, so the browser sends an OPTIONS preflight
+      // first, and a Google Apps Script web app does not answer OPTIONS. The
+      // beacon would fail silently. text/plain keeps it a simple request; the
+      // endpoint reads the raw body and parses it as JSON itself.
+      var body = new Blob([JSON.stringify(payload)], { type: "text/plain;charset=UTF-8" });
       if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, body)) { return; }
       fetch(ENDPOINT, { method: "POST", body: JSON.stringify(payload),
-                        headers: { "Content-Type": "application/json" },
+                        headers: { "Content-Type": "text/plain;charset=UTF-8" },
                         keepalive: true, mode: "no-cors" });
     } catch (e) { /* measurement never breaks a page */ }
   }
