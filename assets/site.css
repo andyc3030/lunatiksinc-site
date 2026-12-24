@@ -157,3 +157,16 @@ label.chk input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent
 label.consent { margin: 4px 0 0; color: var(--muted); font-size: .9rem; max-width: 62ch; }
 #summary pre { white-space: pre-wrap; word-break: break-word; font: 400 .92rem/1.6 ui-monospace, Menlo, monospace;
   color: var(--lunatiks-text); background: #0C0A12; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; overflow-x: auto; }
+
+/* Bullet lists. Used across the site for the short, scannable copy. */
+.ticks { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 11px; }
+.ticks li { position: relative; padding-left: 26px; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .62em;
+  width: 11px; height: 2px; background: var(--lunatiks-primary); }
+.steps { padding-left: 0; margin: 18px 0; list-style: none; counter-reset: s; display: grid; gap: 13px; }
+.steps li { position: relative; padding-left: 38px; counter-increment: s; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0;
+  width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--lunatiks-primary);
+  color: var(--lunatiks-text); font-size: .78rem; font-weight: 700;
+  display: grid; place-items: center; }
+.ticks li strong, .steps li strong { display: block; color: var(--lunatiks-text); }
