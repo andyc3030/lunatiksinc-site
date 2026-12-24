@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Redirect stubs: no content of their own.
+Disallow: /prices.html
+Disallow: /assessment.html
+Disallow: /engines.html
+Disallow: /kyc-demo.html
+Disallow: /legal-demo.html
+
+Sitemap: https://lunatiksinc.com/sitemap.xml
